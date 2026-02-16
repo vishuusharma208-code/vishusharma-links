@@ -1,0 +1,150 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family: 'Segoe UI', sans-serif;
+}
+
+body{
+    height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    
+    /* Mountain Background */
+    background: url("https://images.unsplash.com/photo-1501785888041-af3ef285b470") no-repeat center center/cover;
+}
+
+/* Dark overlay for better readability */
+body::before{
+    content:"";
+    position:absolute;
+    top:0;
+    left:0;
+    width:100%;
+    height:100%;
+    background: rgba(0,0,0,0.5);
+    z-index:-1;
+}
+
+.card{
+    background: rgba(255,255,255,0.1);
+    padding:40px;
+    width:320px;
+    text-align:center;
+    border-radius:20px;
+    backdrop-filter: blur(15px);
+    box-shadow: 0 0 30px rgba(0,0,0,0.7);
+    animation: fadeIn 1.5s ease;
+    position:relative;
+    z-index:1;
+}
+
+.profile{
+    width:100px;
+    border-radius:50%;
+    margin-bottom:15px;
+    border:3px solid white;
+}
+
+h1{
+    color:white;
+    margin-bottom:5px;
+}
+
+p{
+    color:#ddd;
+    margin-bottom:25px;
+}
+
+.btn{
+    display:block;
+    text-decoration:none;
+    padding:12px;
+    margin:12px 0;
+    border-radius:30px;
+    color:white;
+    font-weight:bold;
+    transition:0.4s;
+}
+
+.insta{
+    background: linear-gradient(45deg, #f09433, #e6683c, #dc2743);
+}
+
+.fb{
+    background:#1877f2;
+}
+
+.wa{
+    background:#25d366;
+}
+
+.btn:hover{
+    transform:scale(1.08);
+    box-shadow:0 0 15px white;
+}
+
+@keyframes fadeIn{
+    from{opacity:0; transform:translateY(20px);}
+    to{opacity:1; transform:translateY(0);}
+}
+.light-mode{
+    background: linear-gradient(135deg, #f5f7fa, #c3cfe2);
+}
+
+.light-mode .card{
+    background: rgba(255,255,255,0.8);
+    color:black;
+}
+
+.light-mode h1,
+.light-mode p{
+    color:black;
+}
+#toggle{
+    position: absolute;
+    top: 15px;
+    right: 15px;
+}
+.social-icons{
+    margin-top:20px;
+}
+
+.icon{
+    display:inline-flex;
+    justify-content:center;
+    align-items:center;
+    width:55px;
+    height:55px;
+    margin:10px;
+    border-radius:50%;
+    font-size:22px;
+    color:white;
+    text-decoration:none;
+    transition:0.4s;
+}
+
+/* Individual colors */
+.insta{
+    background: linear-gradient(45deg,#f09433,#e6683c,#dc2743);
+}
+
+.fb{
+    background:#1877f2;
+}
+
+.wa{
+    background:#25d366;
+}
+
+/* Glow hover effect */
+.icon:hover{
+    transform: scale(1.2);
+    box-shadow: 0 0 20px white;
+}
+
+
+
+
+
